@@ -13,7 +13,7 @@ Uppgiften examinerar främst **läranderesultat 7**: enhetstester med JUnit 5, f
 - Java 27
 - Maven
 - JUnit 6 (Jupiter, 6.1.3) – samma API som JUnit 5, så testerna skrivs på samma sätt
-- JSpecify 1.0.0 – annoteringarna `@NullMarked` och `@Nullable` för null-säkerhet (se *Null-säkerhet* nedan)
+- JSpecify 1.0.1 – annoteringarna `@NullMarked` och `@Nullable` för null-säkerhet (se *Null-säkerhet* nedan)
 
 ## Köra projektet
 
